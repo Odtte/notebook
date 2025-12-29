@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0f0f14, #1b1b25);
+  color: #eaeaf0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+.input-wrapper {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px 36px 12px 12px;
+  border-radius: 10px;
+  border: none;
+  resize: none;
+  background: #111;
+  color: #fff;
+}
+
+textarea:focus {
+  outline: none;
+}
+
+.icon-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #6c6cff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.danger {
+  background: rgba(255, 80, 80, 0.15);
+  color: #ff9a9a;
+}
+
+button.danger:hover {
+  background: rgba(255, 80, 80, 0.25);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.note-text {
+  flex: 1;
+  white-space: pre-wrap;
+}
+
+.delete-note {
+  background: none;
+  border: none;
+  color: #ff9a9a;
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.delete-note:hover {
+  opacity: 1;
+}
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 16px;
+    align-items: flex-start;
+  }
+
+  .app {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  textarea {
+    min-height: 100px;
+    font-size: 15px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  li {
+    font-size: 15px;
+  }
+
+  .delete-note,
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+}

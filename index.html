@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Записничок</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Записничок</h1>
+    <p class="subtitle">Місце, де думки не тікають</p>
+
+    <div class="input-wrapper">
+      <textarea id="noteInput" placeholder="Напиши щось для себе..."></textarea>
+      <button id="clearInput" class="danger icon-btn" title="Очистити поле">✕</button>
+    </div>
+
+    <div class="buttons">
+      <button id="saveNote">Зберегти думку</button>
+      <button id="clearNotes" class="danger">Очистити все</button>
+    </div>
+
+    <ul id="notesList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
